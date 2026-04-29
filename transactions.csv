@@ -1,0 +1,16 @@
+amount,hour,device,merchant,is_fraud
+120,10,Android,Recharge,0
+5000,2,iOS,Shopping,1
+250,14,Android,Bills,0
+7000,1,Android,Shopping,1
+80,20,iOS,Recharge,0
+9500,3,Android,Shopping,1
+400,11,iOS,Bills,0
+3000,23,Android,Shopping,0
+8700,2,iOS,Shopping,1
+150,18,Android,Recharge,0
+6200,4,Android,Bills,1
+200,9,iOS,Recharge,0
+4500,22,Android,Shopping,0
+9999,1,iOS,Shopping,1
+320,13,Android,Bills,0
